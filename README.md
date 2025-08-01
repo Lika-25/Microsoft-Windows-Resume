@@ -1,5 +1,3 @@
-# Lab 5 — Responsive Web Design
-
 This project demonstrates responsive layout techniques using HTML and CSS. The goal is to ensure that the website displays properly across a wide range of screen sizes — from small mobile devices (320px) to large desktop monitors (1920px).
 
 ## Technologies Used
