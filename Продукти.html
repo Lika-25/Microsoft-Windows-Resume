@@ -6,6 +6,8 @@
     <title>Microsoft Windows</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="styles.css">
+    <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+    <script src="menu.js"></script>
 </head>
  <header>
         <h1>Інтегровані програмні продукти </h1>
@@ -13,16 +15,14 @@
 <body>
 
     <nav>
+        <button id="menu-button">Меню</button>
         <ul id="menu-table">
-            <li><a href="код.html">Головна сторінка</a>
-            </li>
-            <li><a href="Версії.html">Версії</a>
-            </li>
-            <li><a href="Продукти.html">Інтегровані програмні продукти</a>
-            </li>
-            <li><a href="Популярність.html">Популярність</a>
-            </li>
+            <li><a href="код.html">Головна сторінка</a></li>
+            <li><a href="Версії.html">Версії</a></li>
+            <li><a href="Продукти.html">Інтегровані програмні продукти</a></li>
+            <li><a href="Популярність.html">Популярність</a></li>
         </ul>
+        
     </nav>
    
 
@@ -96,8 +96,11 @@
     </div>
 
     <footer>
-        <p> <a href="Резюме.html">© Сімак </a></p>
+        <p> <a href="Резюме.html">© Сімак</a></p>
+        <p>Цитата дня: <span id="quote-of-the-day"></span></p>
     </footer>
+    <script src="quote.js"></script>
+
 </body>
 
 </html>
