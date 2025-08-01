@@ -1,0 +1,51 @@
+body {
+    background-color: #03020b;
+    background-image: url('фон.gif'); 
+    background-repeat: repeat-x; 
+    background-position: center ; 
+    
+}
+
+.resume {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    background: #0b064d ;
+    font-family: Verdana, sans-serif;
+    font-size: 14px; 
+    line-height: 1.6; 
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color:#0894b4;
+}
+
+h1, h2, h3
+{
+    font-family: 'Times New Roman', serif;
+    font-weight: bold; 
+    font-size: 24px; 
+}
+
+p, ul, ol, li {
+    color: #86d7ff;
+}
+
+footer {
+    font-family: Verdana, sans-serif; 
+    font-size: 14px; 
+    color: #86d7ff;
+
+}
+
+form input[type="text"], form input[type="email"], form input[type="tel"] {
+    background-color:   #86d7ff;
+    border: 2px solid   #0b064d ; 
+}
+
+
+form textarea {
+  
+    background-color:  #86d7ff;
+    border: 2px solid  #0b064d ;
+}
