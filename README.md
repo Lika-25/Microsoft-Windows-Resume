@@ -1,4 +1,3 @@
-
 This project introduces basic JavaScript functionality for enhancing web page interactivity. The site was upgraded to include custom script logic using vanilla JavaScript.
 
 ## Technologies Used
