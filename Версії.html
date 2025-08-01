@@ -1,122 +1,170 @@
 <!DOCTYPE html>
-<html>
+<html lang="uk">
 
 <head>
     <meta charset="utf-8">
     <title>Microsoft Windows</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
-    <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
-    <script src="menu.js"></script>
 </head>
-<header>
+
+<body class="bg-repeat" style="background-image: url('fon.png');">
+    <header class="bg-primary text-white text-left p-4 rounded">
         <h1>Версії Microsoft Windows </h1>
     </header>
-<body>
-
-    <nav>
-        <button id="menu-button">Меню</button>
-        <ul id="menu-table">
-            <li><a href="код.html">Головна сторінка</a></li>
-            <li><a href="Версії.html">Версії</a></li>
-            <li><a href="Продукти.html">Інтегровані програмні продукти</a></li>
-            <li><a href="Популярність.html">Популярність</a></li>
-        </ul>
-        
-    </nav>
-    
-
-    <div class="content">
-        <section>
-            <div class="image-container">
-            <img src="WINDOWS.png"Образ Windows  версий" style="float: left; margin-right: 10px;" width="560" height="114" >
-
-        </div>
-            <p> Перші версії Windows не були повноцінними операційними системами, а були надбудовами для операційної системи DOS і були, по суті,
-             багатофункціональним розширенням, яке додавало підтримку нових режимів роботи процесора, підтримку багатозадачності, забезпечувало стандартизацію
-             інтерфейсів апаратного забезпечення, обмін даними між додатками та одноманітність користувацьких інтерфейсів програм. Для створення
-             графічного інтерфейсу використовувалися вбудовані засоби GDI і USER.
-             Перші версії Windows складалися з трьох модулів - KERNEL, GDI і USER. Перший із них забезпечував керування пам'яттю, запуск виконуваних 
-             файлів і завантаження динамічних бібліотек DLL, другий відповідав за графіку, третій - за вікна. Вони працювали з процесорами, починаючи з Intel 8086. </p>
-            <ol>
-                <li><strong>Windows NT 3.1</strong> (1993)</li>
-                <li><strong>Windows NT 3.5</strong> (1994)</li>
-                <li><strong>Windows NT 3.51</strong> (1995)</li>
-                <li><strong>Windows NT 4.0</strong> (1996)</li>
-                <li><strong>Windows 2000</strong> — Windows NT 5.0 (2000)</li>
-                <li><strong>Windows XP</strong> — Windows NT 5.1 (2001)</li>
-                <li><strong>Windows XP 64-bit Edition</strong> — Windows NT 5.2 (2003)</li>
-                <li><strong>Windows Server 2003</strong> — Windows NT 5.2 (2003)</li>
-                <li><strong>Windows XP Professional x64 Edition</strong> — Windows NT 5.2 (2005)</li>
-                <li><strong>Windows Home Server</strong> — Windows NT 5.2 (2007)</li>
-                <li><strong>Windows Vista</strong> — Windows NT 6.0 (2007)</li>
-                <li><strong>Windows Server 2008</strong> — Windows NT 6.0 (2008)</li>
-                <li><strong>Windows Small Business Server</strong> — Windows NT 6.0 (2008)</li>
-                <li><strong>Windows 7</strong> — Windows NT 6.1 (2009)</li>
-                <li><strong>Windows Server 2008 R2</strong> — Windows NT 6.1 (2009)</li>
-                <li><strong>Windows Home Server 2011</strong> — Windows NT 6.1 (2011)</li>
-                <li><strong>Windows 8</strong> — Windows NT 6.2 (2012)</li>
-                <li><strong>Windows Server 2012</strong> — Windows NT 6.2 (2012)</li>
-                <li><strong>Windows 8.1</strong> — Windows NT 6.3 (2013)</li>
-                <li><strong>Windows Server 2012 R2</strong> — Windows NT 6.3 (2013)</li>
-                <li><strong>Windows 10</strong> — Windows NT 10.0 (2015)</li>
-                <li><strong>Windows Server 2016</strong> — Windows NT 10.1 (2016)</li>
-                <li><strong>Windows Server 2019</strong> — Windows NT 10.2 (2019)</li>
-                <li><strong>Windows 11</strong> — Windows NT 10.0.22000 (2021)</li>
-                <li><strong>Windows Server 2022</strong> — Windows NT 10.3 (2021)</li>
-            </ol>
-
-            <h2>Останні версії Windows</h2>
-            <ol>
-                <li>Windows 10 — Windows NT 10.0 (2015)</li>
-                <li>Windows 11 — Windows NT 10.0.22000 (2021)</li>
-            </ol>
-
-            <h2>Умовні обозначення:</h2>
-
-            <ul>
-                <li><strong>RTM</strong> — завершення підтримки першого оновлення</li>
-                <li><strong>осн.</strong> — завершення дії ліцензії для першого (основного) релізу</li>
-                <li><strong>SBL</strong> — завершення строку ліцензії для виробників[4]</li>
-                <li><strong>retail</strong> — завершення строку ліцензії для роздрібних покупців</li>
-                <li><strong>SPx</strong> — завершення строку ліцензії для різних додатків (сервіс-паків) до системи</li>
-                <li><strong>ext</strong> — повне завершення підтримки системи</li>
-                <li><strong>платний</strong> — платне завершення підтримки системи</li>
-            </ul>
-        </section>
-
-        <aside class="sidebar">
-            <h2>Windows</h2>
-
-            <div class="image-container">
-                <img src="Win.png" alt="Образ Windows">
+    <nav class="navbar navbar-expand-md navbar-dark bg-danger rounded">
+        <div class="container"> <button class="navbar-toggler" type="button" data-toggle="collapse"
+                data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav nav-fill w-100">
+                    <li class="nav-item"><a class="nav-link" href="код.html">Головна сторінка</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Версії.html">Версії</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Продукти.html">Інтегровані програмні продукти</a>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="Популярність.html">Популярність</a></li>
+                </ul>
             </div>
-
-            <h3>Робочий стіл Windows 11 - панель завдань і головне меню за замовчуванням відцентровані</h3>
-            <ul>
-                <li><strong>Розробник</strong> Microsoft</li>
-                <li><strong> Вихідний код</strong> Закритий вихідний код / Shared source</li>
-                <li><strong>Перший випуск </strong> Windows 1.0x (20 листопада 1985)</li>
-                <li><strong>Остання версія</strong> Windows 11 (5 жовтня 2021)</li>
-                <li><strong>Остання тестова версія </strong> 10.0.22567.200 (7 березня 2022)</li>
-                <li><strong>Метод оновлення</strong> Центр оновлення Windows</li>
-                <li><strong>Менеджери пакетів</strong> Установник Windows і Microsoft Store</li>
-                <li><strong>Підтримувані мови </strong> Багатомовна</li>
-                <li><strong>Підтримувані платформи</strong> ARM, IA-64, MIPS, DEC Alpha, PowerPC і x86</li>
-                <li><strong>Тип ядра</strong> Гібридне ядро</li>
-                <li><strong>Інтерфейс</strong> Windows Runtime, Windows API, .NET Framework, Універсальна платформа
-                    Windows, .NET Compact Framework, .NET, Windows Forms і Windows Presentation Foundation</li>
-                <li><strong>Ліцензія</strong> Microsoft EULA</li>
-                <li><strong>Стан</strong> Актуальний</li>
-                <li><strong>Попередня</strong> MS-DOS</li>
-            </ul>
-
-        </aside>
+        </div>
+    </nav>
+    <div class="container-fluid main-content ">
+        <div class="row">
+            <section class="col-lg-8 order-lg-1 order-1 py-4">
+                <div class="pl-3"> <img src="WINDOWS.png" alt="Образ Windows версий"
+                    style="float: left; margin-right: 10px;" width="650" height="130" class="img-fluid mb-3">
+                    <p> Перші версії Windows не були повноцінними операційними системами, а були надбудовами для
+                        операційної системи DOS і були, по суті, багатофункціональним розширенням, яке додавало
+                        підтримку нових режимів роботи процесора, підтримку багатозадачності, забезпечувало
+                        стандартизацію інтерфейсів апаратного забезпечення, обмін даними між додатками та одноманітність
+                        користувацьких інтерфейсів програм. Для створення графічного інтерфейсу використовувалися
+                        вбудовані засоби GDI і USER. Перші версії Windows складалися з трьох модулів - KERNEL, GDI і
+                        USER. Перший із них забезпечував керування пам'яттю, запуск виконуваних файлів і завантаження
+                        динамічних бібліотек DLL, другий відповідав за графіку, третій - за вікна. Вони працювали з
+                        процесорами, починаючи з Intel 8086. </p>
+                </div>
+                <ol>
+                    <li><strong>Windows NT 3.1</strong> (1993)</li>
+                    <li><strong>Windows NT 3.5</strong> (1994)</li>
+                    <li><strong>Windows NT 3.51</strong> (1995)</li>
+                    <li><strong>Windows NT 4.0</strong> (1996)</li>
+                    <li><strong>Windows 2000</strong> — Windows NT 5.0 (2000)</li>
+                    <li><strong>Windows XP</strong> — Windows NT 5.1 (2001)</li>
+                    <li><strong>Windows XP 64-bit Edition</strong> — Windows NT 5.2 (2003)</li>
+                    <li><strong>Windows Server 2003</strong> — Windows NT 5.2 (2003)</li>
+                    <li><strong>Windows XP Professional x64 Edition</strong> — Windows NT 5.2 (2005)</li>
+                    <li><strong>Windows Home Server</strong> — Windows NT 5.2 (2007)</li>
+                    <li><strong>Windows Vista</strong> — Windows NT 6.0 (2007)</li>
+                    <li><strong>Windows Server 2008</strong> — Windows NT 6.0 (2008)</li>
+                    <li><strong>Windows Small Business Server</strong> — Windows NT 6.0 (2008)</li>
+                    <li><strong>Windows 7</strong> — Windows NT 6.1 (2009)</li>
+                    <li><strong>Windows Server 2008 R2</strong> — Windows NT 6.1 (2009)</li>
+                    <li><strong>Windows Home Server 2011</strong> — Windows NT 6.1 (2011)</li>
+                    <li><strong>Windows 8</strong> — Windows NT 6.2 (2012)</li>
+                    <li><strong>Windows Server 2012</strong> — Windows NT 6.2 (2012)</li>
+                    <li><strong>Windows 8.1</strong> — Windows NT 6.3 (2013)</li>
+                    <li><strong>Windows Server 2012 R2</strong> — Windows NT 6.3 (2013)</li>
+                    <li><strong>Windows 10</strong> — Windows NT 10.0 (2015)</li>
+                    <li><strong>Windows Server 2016</strong> — Windows NT 10.1 (2016)</li>
+                    <li><strong>Windows Server 2019</strong> — Windows NT 10.2 (2019)</li>
+                    <li><strong>Windows 11</strong> — Windows NT 10.0.22000 (2021)</li>
+                    <li><strong>Windows Server 2022</strong> — Windows NT 10.3 (2021)</li>
+                </ol>
+                <h2>Останні версії Windows</h2>
+                <ol>
+                    <li>Windows 10 — Windows NT 10.0 (2015)</li>
+                    <li>Windows 11 — Windows NT 10.0.22000 (2021)</li>
+                </ol>
+                <h2>Умовні обозначення:</h2>
+                <ul>
+                    <li><strong>RTM</strong> — завершення підтримки першого оновлення</li>
+                    <li><strong>осн.</strong> — завершення дії ліцензії для першого (основного) релізу</li>
+                    <li><strong>SBL</strong> — завершення строку ліцензії для виробників[4]</li>
+                    <li><strong>retail</strong> — завершення строку ліцензії для роздрібних покупців</li>
+                    <li><strong>SPx</strong> — завершення строку ліцензії для різних додатків (сервіс-паків) до системи
+                    </li>
+                    <li><strong>ext</strong> — повне завершення підтримки системи</li>
+                    <li><strong>платний</strong> — платне завершення підтримки системи</li>
+                </ul>
+            </section>
+            <aside class="col-lg-4 order-lg-2 order-2 py-4">
+                <div class="image-container text-center mb-3"> <img src="Win.png" alt="Образ Windows" class="img-fluid">
+                </div>
+                <h3>Робочий стіл Windows 11 </h3>
+                <div class="table-responsive">
+                    <table class="table table-striped">
+                        <tbody>
+                            <tr>
+                                <td><strong>Розробник</strong></td>
+                                <td>Microsoft</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Вихідний код</strong></td>
+                                <td>Закритий вихідний код / Shared source</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Перший випуск</strong></td>
+                                <td>Windows 1.0x (20 листопада 1985)</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Остання версія</strong></td>
+                                <td>Windows 11 (5 жовтня 2021)</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Остання тестова версія</strong></td>
+                                <td>10.0.22567.200 (7 березня 2022)</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Метод оновлення</strong></td>
+                                <td>Центр оновлення Windows</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Менеджери пакетів</strong></td>
+                                <td>Установник Windows і Microsoft Store</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Підтримувані мови</strong></td>
+                                <td>Багатомовна</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Підтримувані платформи</strong></td>
+                                <td>ARM, IA-64, MIPS, DEC Alpha, PowerPC і x86</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Тип ядра</strong></td>
+                                <td>Гібридне ядро</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Інтерфейс</strong></td>
+                                <td>Windows Runtime, Windows API, .NET Framework, Універсальна платформа Windows, .NET
+                                    Compact Framework, .NET, Windows Forms і Windows Presentation Foundation</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Ліцензія</strong></td>
+                                <td>Microsoft EULA</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Стан</strong></td>
+                                <td>Актуальний</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Попередня</strong></td>
+                                <td>MS-DOS</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </aside>
+        </div>
     </div>
-    <footer>
-        <p> <a href="Резюме.html">© Сімак</a></p>
-        <p>Цитата дня: <span id="quote-of-the-day"></span></p>
+    <footer class="text-center bg-light py-4 order-3 mt-10 bg-light text-dark px-5 container-fluid rounded">
+        <p class="mb-0"> <a href="Резюме.html" class="text-dark">© Сімак</a></p>
+        <p class="mb-0">Цитата дня: <span id="quote-of-the-day" class="text-dark"></span></p>
     </footer>
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
     <script src="quote.js"></script>
 
 </body>

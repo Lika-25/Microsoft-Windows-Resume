@@ -4,11 +4,12 @@
 <head>
     <meta charset="utf-8">
     <title>Моє резюме</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
     <link rel="stylesheet" type="text/css" href="style.css">
 </head>
 
 <body>
-    <div class="resume">
+    <div class="resume container">
         <h1 style="text-align: center;">Резюме студента</h1>
         <img src="./PHOTO.png" width="164" height="216" style="float: right" alt="Моя фотографія">
         <h2>Сімак Анжеліка Віталіївна 12.03.2005</h2>
@@ -61,10 +62,9 @@
         <hr>
         <a href="Таблиця.html">Я вмію створювати таблиці</a>
     </div>
-    <footer>
-        <h3>
-            Моя контактна інформація:
-        </h3>
+
+    <footer class="container">
+        <h3>Моя контактна інформація:</h3>
         <b>Телефони:</b>
         <ul>
             <li>+380937809940, </li>
@@ -72,7 +72,7 @@
             <li>+380989781312.</li>
         </ul>
         <p><b>Email:</b> kapiba@ukr.net </p>
-        <div style="text-align: center;">
+        <div class="text-center">
             <a href="https://t.me/Lika9526">
                 <img src="./telegram.png" width="50" height="50" alt="іконка телеграмм">
             </a>
@@ -83,24 +83,69 @@
                 <img src="./twitter.png" width="50" height="50" alt="іконка твітер">
             </a>
 
-            <h3>
-                Заповніть форму для обратного зв'язку:
-            </h3>
-            <form>
-                <label for="name">Ім'я:</label>
-                <input type="text" id="name" name="name" required><br>
+            <h3>Заповніть форму для обратного зв'язку:</h3>
+            <form class="needs-validation" novalidate>
+                <div class="form-group">
+                    <label for="name">Ім'я:</label>
+                    <input type="text" class="form-control" id="name" name="name" required>
+                    <div class="valid-feedback">Коректне ім'я!</div>
+                    <div class="invalid-feedback">Будь ласка, введіть ім'я.</div>
+                </div>
 
-                <label for="email">Електронна пошта:</label>
-                <input type="email" id="email" name="email" required><br>
+                <div class="form-group">
+                    <label for="email">Електронна пошта:</label>
+                    <input type="email" class="form-control" id="email" name="email" required>
+                    <div class="valid-feedback">Коректна електронна пошта!</div>
+                    <div class="invalid-feedback">Будь ласка, введіть коректну електронну пошту.</div>
+                </div>
 
-                <label for="phone">Телефон:</label>
-                <input type="tel" id="phone" name="phone"><br>
+                <div class="form-group">
+                    <label for="phone">Телефон:</label>
+                    <input type="tel" class="form-control" id="phone" name="phone" required>
+                    <div class="valid-feedback">Коректний телефон!</div>
+                    <div class="invalid-feedback">Будь ласка, введіть коректний.</div>
+                </div>
 
-                <label for="message">Текст повідомлення:</label><br>
-                <textarea id="message" name="message" rows="4" cols="50"></textarea><br>
+                <div class="form-group">
+                    <label for="message">Текст повідомлення:</label>
+                    <textarea class="form-control" id="message" name="message" rows="4" cols="50"></textarea>
+                </div>
 
-                <input type="submit" value="Відправити">
+                <button type="submit" class="btn btn-primary">Відправити</button>
             </form>
         </div>
     </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
+    <script>
+        (function () {
+            'use strict';
+            window.addEventListener('load', function () {
+                var forms = document.getElementsByClassName('needs-validation');
+                var validation = Array.prototype.filter.call(forms, function (form) {
+                    form.addEventListener('submit', function (event) {
+                        if (form.checkValidity() === false) {
+                            event.preventDefault();
+                            event.stopPropagation();
+                        }
+                        form.classList.add('was-validated');
+
+                        var inputs = form.querySelectorAll('.form-control');
+                        inputs.forEach(function (input) {
+                            if (input.checkValidity()) {
+                                input.classList.remove('has-error');
+                                input.classList.add('has-success');
+                            } else {
+                                input.classList.remove('has-success');
+                                input.classList.add('has-error');
+                            }
+                        });
+                    }, false);
+                });
+            }, false);
+        })();
+    </script>
 </body>
+
+</html>

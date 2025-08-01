@@ -1,106 +1,122 @@
 <!DOCTYPE html>
-<html>
+<html lang="uk">
 
 <head>
-    <meta charset="utf-8">
-    <title>Microsoft Windows</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="styles.css">
-    <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
-    <script src="menu.js"></script>
+	<meta charset="UTF-8">
+	<title>Microsoft Windows</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+	<link rel="stylesheet" href="styles.css"> 
 </head>
- <header>
-        <h1>Інтегровані програмні продукти </h1>
-    </header>
-<body>
 
-    <nav>
-        <button id="menu-button">Меню</button>
-        <ul id="menu-table">
-            <li><a href="код.html">Головна сторінка</a></li>
-            <li><a href="Версії.html">Версії</a></li>
-            <li><a href="Продукти.html">Інтегровані програмні продукти</a></li>
-            <li><a href="Популярність.html">Популярність</a></li>
-        </ul>
-        
-    </nav>
-   
-
-    <div class="content">
-        <section>
-                <img src="Paket.png" alt="Образ Windows" style="float: right; margin-right: 10px;" width="196" height="138">
-           
-            
-            <p>Пакет <strong>Windows</strong> містить "<strong>стандартні</strong>" додатки, такі як <ul>
-                <li>Браузер (Internet Explorer і Microsoft Edge)</li>
-                <li>Поштовий клієнт (Outlook Express або Пошта Windows)</li>
-                <li>Музичний і відеопрогравач (Windows Media)</li>
-            </ul>
-            
-            За допомогою технологій <strong>COM</strong> і <strong>OLE</strong> їхні
-                компоненти можуть бути використані в додатках сторонніх виробників. Ці продукти безкоштовні і можуть
-                бути вільно викачані з офіційного сайту Microsoft, однак для встановлення деяких з них необхідно мати
-                ліцензійну версію <strong>Windows</strong> (вірно тільки для ранніх версій до <strong>Windows
-                    98</strong> є невід'ємною частиною системи). Запуск цих програм під іншими операційними системами
-                можливий тільки за допомогою емуляторів середовища <strong>Windows</strong> (<strong>Wine</strong>).
-                <img src="WINE.png" alt="Образ Windows wine " style="float: left; margin-right: 10px;" width="120" height="180">
-            </p>
-        <p> Навколо факту включення таких "<strong>стандартних</strong>" продуктів до ОС <strong>Windows</strong>
-                розгорається багато дискусій та юридичних суперечок, що, на думку сторонніх розробників, призводить до
-                відсутності конкуренції та створює перешкоди для розповсюдження конкуруючих продуктів, вони ж часто
-                ставлять під сумнів якість браузера <strong>Internet Explorer</strong>                
-                <img src="Exp.png" alt="Образ Internet Explorer " style="float: right; margin-right: 10px;" width="120" height="117">
-                , пояснюючи його популярність
-                входженням до пакету <strong>Windows</strong> та поганою поінформованістю користувачів про наявність
-                альтернатив.            
-            </p>
-            <p>У 1997 році компанія <strong>Sun Microsystems</strong>
-                <img src="Sun.png" alt="Образ Sun Microsystems " style="float: left; margin-right: 10px;" width="122" height="52">
-                (нині належить <strong>Oracle</strong>) подала до 
-                <img src="Java.png" alt="Образ Java " style="float: right; margin-right: 10px;" width="60" height="109">
-                суду на компанію за порушення ліцензії на використання технологій <strong>Java</strong>.
-                У 2001 році
-                <strong>Microsoft</strong> виплатила штраф і виключила несумісну з ліцензованою віртуальну машину
-                <strong>Java</strong> зі складу своїх продуктів.
-            </p>
-
-        </section>
-
-        <aside class="sidebar">
-            <h2>Windows</h2>
-
-            <div class="image-container">
-                <img src="Win.png" alt="Образ Windows">
-            </div>
-
-            <h3>Робочий стіл Windows 11 - панель завдань і головне меню за замовчуванням відцентровані</h3>
-            <ul>
-                <li><strong>Розробник</strong> Microsoft</li>
-                <li><strong> Вихідний код</strong> Закритий вихідний код / Shared source</li>
-                <li><strong>Перший випуск </strong> Windows 1.0x (20 листопада 1985)</li>
-                <li><strong>Остання версія</strong> Windows 11 (5 жовтня 2021)</li>
-                <li><strong>Остання тестова версія </strong> 10.0.22567.200 (7 березня 2022)</li>
-                <li><strong>Метод оновлення</strong> Центр оновлення Windows</li>
-                <li><strong>Менеджери пакетів</strong> Установник Windows і Microsoft Store</li>
-                <li><strong>Підтримувані мови </strong> Багатомовна</li>
-                <li><strong>Підтримувані платформи</strong> ARM, IA-64, MIPS, DEC Alpha, PowerPC і x86</li>
-                <li><strong>Тип ядра</strong> Гібридне ядро</li>
-                <li><strong>Інтерфейс</strong> Windows Runtime, Windows API, .NET Framework, Універсальна платформа
-                Windows, .NET Compact Framework, .NET, Windows Forms і Windows Presentation Foundation</li>
-                <li><strong>Ліцензія</strong> Microsoft EULA</li>
-                <li><strong>Стан</strong> Актуальний</li>
-                <li><strong>Попередня</strong> MS-DOS</li>
-            </ul>
-
-        </aside>
-    </div>
-
-    <footer>
-        <p> <a href="Резюме.html">© Сімак</a></p>
-        <p>Цитата дня: <span id="quote-of-the-day"></span></p>
-    </footer>
-    <script src="quote.js"></script>
-
+<body class="bg-repeat" style="background-image: url('fon.png');">
+	<header class="bg-primary text-white text-left p-4 rounded">
+		<h1>Інтегровані програмні продукти </h1>
+	</header>
+	<nav class="navbar navbar-expand-md navbar-dark bg-danger rounded">
+		<div class="container"> <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+			<div class="collapse navbar-collapse" id="navbarNav">
+				<ul class="navbar-nav nav-fill w-100">
+					<li class="nav-item"><a class="nav-link" href="код.html">Головна сторінка</a></li>
+					<li class="nav-item"><a class="nav-link" href="Версії.html">Версії</a></li>
+					<li class="nav-item"><a class="nav-link" href="Продукти.html">Інтегровані програмні продукти</a> </li>
+					<li class="nav-item"><a class="nav-link" href="Популярність.html">Популярність</a></li>
+				</ul>
+			</div>
+		</div>
+	</nav>
+	<div class="container-fluid main-content ">
+		<div class="row">
+			<section class="col-lg-8 order-lg-1 order-1 py-4">
+				<div class="pl-3"> <img src="Paket.png" alt="Образ Windows" style="float: right; margin-right: 10px;" width="196" height="138" class="img-fluid mb-3">
+					<p>Пакет <strong>Windows</strong> містить "<strong>стандартні</strong>" додатки, такі як
+						<ul>
+							<li>Браузер (Internet Explorer і Microsoft Edge)</li>
+							<li>Поштовий клієнт (Outlook Express або Пошта Windows)</li>
+							<li>Музичний і відеопрогравач (Windows Media)</li>
+						</ul>
+						<p> За допомогою технологій <strong>COM</strong> і <strong>OLE</strong> їхні компоненти можуть бути використані в додатках сторонніх виробників. Ці продукти безкоштовні і можуть бути вільно викачані з офіційного сайту Microsoft, однак для встановлення деяких з них необхідно мати ліцензійну версію <strong>Windows</strong> (вірно тільки для ранніх версій до <strong>Windows
+                            98</strong> є невід'ємною частиною системи). Запуск цих програм під іншими операційними системами можливий тільки за допомогою емуляторів середовища <strong>Windows</strong> (<strong>Wine</strong>). <img src="WINE.png" alt="Образ Windows wine " style="float: left; margin-right: 10px;" width="120" height="180"> </p>
+						<p> Навколо факту включення таких "<strong>стандартних</strong>" продуктів до ОС <strong>Windows</strong> розгорається багато дискусій та юридичних суперечок, що, на думку сторонніх розробників, призводить до відсутності конкуренції та створює перешкоди для розповсюдження конкуруючих продуктів, вони ж часто ставлять під сумнів якість браузера <strong>Internet Explorer</strong> <img src="Exp.png" alt="Образ Internet Explorer " style="float: right; margin-right: 10px;" width="120" height="117"> , пояснюючи його популярність входженням до пакету <strong>Windows</strong> та поганою поінформованістю користувачів про наявність альтернатив. </p>
+						<p>У 1997 році компанія <strong>Sun Microsystems</strong> <img src="Sun.png" alt="Образ Sun Microsystems " style="float: left; margin-right: 10px;" width="122" height="52"> (нині належить <strong>Oracle</strong>) подала до <img src="Java.png" alt="Образ Java " style="float: right; margin-right: 10px;" width="60" height="109"> суду на компанію за порушення ліцензії на використання технологій <strong>Java</strong>. У 2001 році <strong>Microsoft</strong> виплатила штраф і виключила несумісну з ліцензованою віртуальну машину <strong>Java</strong> зі складу своїх продуктів. </p>
+				</div>
+			</section>
+			<aside class="col-lg-4 order-lg-2 order-2 py-4">
+				<div class="image-container text-center mb-3"> <img src="Win.png" alt="Образ Windows" class="img-fluid"> </div>
+				<h3>Робочий стіл Windows 11 </h3>
+				<table class="table table-striped">
+					<tbody>
+						<tr>
+							<td><strong>Розробник</strong></td>
+							<td>Microsoft</td>
+						</tr>
+						<tr>
+							<td><strong>Вихідний код</strong></td>
+							<td>Закритий вихідний код / Shared source</td>
+						</tr>
+						<tr>
+							<td><strong>Перший випуск</strong></td>
+							<td>Windows 1.0x (20 листопада 1985)</td>
+						</tr>
+						<tr>
+							<td><strong>Остання версія</strong></td>
+							<td>Windows 11 (5 жовтня 2021)</td>
+						</tr>
+						<tr>
+							<td><strong>Остання тестова версія</strong></td>
+							<td>10.0.22567.200 (7 березня 2022)</td>
+						</tr>
+						<tr>
+							<td><strong>Метод оновлення</strong></td>
+							<td>Центр оновлення Windows</td>
+						</tr>
+						<tr>
+							<td><strong>Менеджери пакетів</strong></td>
+							<td>Установник Windows і Microsoft Store</td>
+						</tr>
+						<tr>
+							<td><strong>Підтримувані мови</strong></td>
+							<td>Багатомовна</td>
+						</tr>
+						<tr>
+							<td><strong>Підтримувані платформи</strong></td>
+							<td>ARM, IA-64, MIPS, DEC Alpha, PowerPC і x86</td>
+						</tr>
+						<tr>
+							<td><strong>Тип ядра</strong></td>
+							<td>Гібридне ядро</td>
+						</tr>
+						<tr>
+							<td><strong>Інтерфейс</strong></td>
+							<td>Windows Runtime, Windows API, .NET Framework, Універсальна платформа Windows, .NET Compact Framework, .NET, Windows Forms і Windows Presentation Foundation</td>
+						</tr>
+						<tr>
+							<td><strong>Ліцензія</strong></td>
+							<td>Microsoft EULA</td>
+						</tr>
+						<tr>
+							<td><strong>Стан</strong></td>
+							<td>Актуальний</td>
+						</tr>
+						<tr>
+							<td><strong>Попередня</strong></td>
+							<td>MS-DOS</td>
+						</tr>
+					</tbody>
+				</table>
+			</aside>
+		</div>
+	</div>
+	<footer class="text-center bg-light py-4 order-3 mt-10 bg-light text-dark px-5 container-fluid rounded">
+		<p class="mb-0"> <a href="Резюме.html" class="text-dark">© Сімак</a></p>
+		<p class="mb-0">Цитата дня: <span id="quote-of-the-day" class="text-dark"></span></p>
+	</footer>
+	<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+	<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"></script>
+	<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+	<script src="quote.js"></script>
 </body>
 
 </html>

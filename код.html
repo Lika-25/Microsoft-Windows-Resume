@@ -1,109 +1,147 @@
 <!DOCTYPE html>
-<html>
+<html lang="uk">
 
 <head>
-    <meta charset="utf-8">
+    <meta charset="UTF-8">
     <title>Microsoft Windows</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
-    <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
-    <script src="menu.js"></script>
 </head>
 
-<body>
-
-    <header>
+<body class="bg-repeat" style="background-image: url('fon.png');">
+    <header class="bg-primary text-white text-left p-4 rounded">
         <h1>Microsoft Windows</h1>
     </header>
-
-    <nav>
-        <button id="menu-button">Меню</button>
-        <ul id="menu-table">
-            <li><a href="код.html">Головна сторінка</a></li>
-            <li><a href="Версії.html">Версії</a></li>
-            <li><a href="Продукти.html">Інтегровані програмні продукти</a></li>
-            <li><a href="Популярність.html">Популярність</a></li>
-        </ul>
-        
-    </nav>
-
-    <div class="content">
-        <section>
-            <img src="Paket.png" alt="Образ Windows" style="float: right; margin-right: 10px;" width="196" height="138">
-            <p>
-                <strong>Windows</strong> (МФА [ˈwɪndəʊz]; з англ. - "вікна", скор. Win) - група родин
-                комерційних пропрієтарних комерційних операційних систем корпорації
-                <strong>Microsoft</strong>, орієнтованих на управління за допомогою графічного інтерфейсу.
-                <strong>MS-DOS</strong>
-                <img src="Dos.png" alt="Образ dos" style="float: left; margin-right: 10px;" width="52" height="56">
-                є прабатьком <strong>Windows</strong>.
-                Кожне сімейство обслуговує певний сектор комп'ютерної індустрії. Активні сімейства
-                <strong>Microsoft Windows</strong>
-                <img src="NT.png" alt="Образ Windows NT" style="float: right; margin-right: 10px;" width="120" height="103">
-                включають <strong>Windows NT</strong> і <strong>Windows IoT</strong>; вони можуть
-                включати підродини (наприклад, <strong>Windows Server</strong> або <strong>Windows Embedded Compact</strong>)
-                (<strong>Windows CE</strong>).
-            </p>
-
-            <p>Непідтримувані - <strong>Windows 9x</strong>, <strong>Windows Mobile</strong>
-                і <img src="Phone.png" alt="Образ Windows Phone" style="float: left; margin-right: 10px;" width="108" height="92">
-                <strong>Windows Phone</strong>. Спочатку <strong>Windows</strong> була всього лише графічною
-                програмою-надбудовою для поширеної в 1980-х і 1990-х роках операційної системи
-                <strong>MS-DOS</strong>. Згідно з даними ресурсу <strong>Net Applications</strong>, станом на серпень 2014
-                <img src="Mobile.png" alt="Образ Windows Phone" style="float: left; margin-right: 10px;" width="120" height="82">
-                року під управлінням
-                операційних систем сімейства <strong>Windows</strong> працює близько 88 % персональних комп'ютерів.
-                <strong>Windows</strong> працює на PC-сумісних архітектурах із процесорами <strong>x86</strong>,
-                <strong>x86-64</strong>, а також на архітектурі <strong>ARM</strong>. Існували також версії для
-                <strong>DEC Alpha</strong>
-                , <strong>MIPS</strong>, <strong>IA-64</strong>,
-                <strong>PowerPC</strong> і <strong>SPARC</strong>.
-            </p>
-
-            <p>Останньою на даний момент операційною системою
-                <strong>Microsoft</strong> є <strong>Windows 11</strong>, представлена 24 червня 2021 року.
-            </p>
-            <img src="DEC.jpg" alt="Образ DEC Alpha" style="float: right; margin-right: 10px;" width="162" height="162">
-            <img src="IBM_PowerPC.jpg" alt="Образ PowerPC" style="float: right; margin-right: 10px;" width="120" height="120">
-            <img src="Sun_Ultra.jpg" alt="Образ SPARC" style="float: right; margin-right: 10px;" width="120" height="120">
-            <div class="image-container">
-                 <img src="IA-64.jpg" alt="Образ IA-64" style="float: right; margin-right: 10px;" width="300" height="176">
-        </div>
-
-        </section>
-        <aside class="sidebar">
-            <h2>Windows</h2>
-
-            <div class="image-container">
-                <img src="Win.png" alt="Образ Windows">
+    <nav class="navbar navbar-expand-md navbar-dark bg-danger rounded">
+        <div class="container"> <button class="navbar-toggler" type="button" data-toggle="collapse"
+                data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav nav-fill w-100">
+                    <li class="nav-item"><a class="nav-link" href="код.html">Головна сторінка</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Версії.html">Версії</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Продукти.html">Інтегровані програмні продукти</a>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="Популярність.html">Популярність</a></li>
+                </ul>
             </div>
-
-            <h3>Робочий стіл Windows 11 - панель завдань і головне меню за замовчуванням відцентровані</h3>
-            <ul>
-                <li><strong>Розробник</strong> Microsoft</li>
-                <li><strong> Вихідний код</strong> Закритий вихідний код / Shared source</li>
-                <li><strong>Перший випуск </strong> Windows 1.0x (20 листопада 1985)</li>
-                <li><strong>Остання версія</strong> Windows 11 (5 жовтня 2021)</li>
-                <li><strong>Остання тестова версія </strong> 10.0.22567.200 (7 березня 2022)</li>
-                <li><strong>Метод оновлення</strong> Центр оновлення Windows</li>
-                <li><strong>Менеджери пакетів</strong> Установник Windows і Microsoft Store</li>
-                <li><strong>Підтримувані мови </strong> Багатомовна</li>
-                <li><strong>Підтримувані платформи</strong> ARM, IA-64, MIPS, DEC Alpha, PowerPC і x86</li>
-                <li><strong>Тип ядра</strong> Гібридне ядро</li>
-                <li><strong>Інтерфейс</strong> Windows Runtime, Windows API, .NET Framework, Універсальна платформа
-                    Windows, .NET Compact Framework, .NET, Windows Forms і Windows Presentation Foundation</li>
-                <li><strong>Ліцензія</strong> Microsoft EULA</li>
-                <li><strong>Стан</strong> Актуальний</li>
-                <li><strong>Попередня</strong> MS-DOS</li>
-            </ul>
-        </aside>
+        </div>
+    </nav>
+    <div class="container-fluid main-content ">
+        <div class="row">
+            <section class="col-lg-8 order-lg-1 order-1 py-4">
+                <div class="pl-3"> <img src="Paket.png" alt="Образ Windows" style="float: right; margin-right: 10px;"
+                        width="196" height="138">
+                    <p> <strong>Windows</strong> (МФА [ˈwɪndəʊz]; з англ. - "вікна", скор. Win) - група родин
+                        комерційних пропрієтарних комерційних операційних систем корпорації <strong>Microsoft</strong>,
+                        орієнтованих на управління за допомогою графічного інтерфейсу. <strong>MS-DOS</strong> <img
+                            src="Dos.png" alt="Образ dos" style="float: left; margin-right: 10px;" width="52"
+                            height="56"> є прабатьком <strong>Windows</strong>. Кожне сімейство обслуговує певний сектор
+                        комп'ютерної індустрії. Активні сімейства <strong>Microsoft Windows</strong> <img src="NT.png"
+                            alt="Образ Windows NT" style="float: right; margin-right: 10px;" width="120" height="103">
+                        включають <strong>Windows NT</strong> і <strong>Windows IoT</strong>; вони можуть включати
+                        підродини (наприклад, <strong>Windows Server</strong> або <strong>Windows Embedded
+                            Compact</strong>) (<strong>Windows CE</strong>). </p>
+                    <p>Непідтримувані - <strong>Windows 9x</strong>, <strong>Windows Mobile</strong> і <img
+                            src="Phone.png" alt="Образ Windows Phone" style="float: left; margin-right: 10px;"
+                            width="108" height="92"> <strong>Windows Phone</strong>. Спочатку <strong>Windows</strong>
+                        була всього лише графічною програмою-надбудовою для поширеної в 1980-х і 1990-х роках
+                        операційної системи <strong>MS-DOS</strong>. Згідно з даними ресурсу <strong>Net
+                            Applications</strong>, станом на серпень 2014 <img src="Mobile.png"
+                            alt="Образ Windows Phone" style="float: left; margin-right: 10px;" width="120" height="82">
+                        року під управлінням операційних систем сімейства <strong>Windows</strong> працює близько 88 %
+                        персональних комп'ютерів. <strong>Windows</strong> працює на PC-сумісних архітектурах із
+                        процесорами <strong>x86</strong>, <strong>x86-64</strong>, а також на архітектурі
+                        <strong>ARM</strong>. Існували також версії для <strong>DEC Alpha</strong> ,
+                        <strong>MIPS</strong>, <strong>IA-64</strong>, <strong>PowerPC</strong> і
+                        <strong>SPARC</strong>. </p>
+                    <p>Останньою на даний момент операційною системою <strong>Microsoft</strong> є <strong>Windows
+                            11</strong>, представлена 24 червня 2021 року. </p> <img src="DEC.jpg" alt="Образ DEC Alpha"
+                        style="float: right; margin-right: 10px;" width="162" height="162"> <img src="IBM_PowerPC.jpg"
+                        alt="Образ PowerPC" style="float: right; margin-right: 10px;" width="120" height="120"> <img
+                        src="Sun_Ultra.jpg" alt="Образ SPARC" style="float: right; margin-right: 10px;" width="120"
+                        height="120"> <img src="IA-64.jpg" alt="Образ IA-64" style="float: right; margin-right: 10px;"
+                        width="250" height="162" >
+                </div>
+            </section>
+            <aside class="col-lg-4 order-lg-2 order-2 py-4">
+                <div class="image-container text-center mb-3"> <img src="Win.png" alt="Образ Windows" class="img-fluid">
+                </div>
+                <h3>Робочий стіл Windows 11 </h3>
+                <table class="table table-striped">
+                    <tbody>
+                        <tr>
+                            <td><strong>Розробник</strong></td>
+                            <td>Microsoft</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Вихідний код</strong></td>
+                            <td>Закритий вихідний код / Shared source</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Перший випуск</strong></td>
+                            <td>Windows 1.0x (20 листопада 1985)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Остання версія</strong></td>
+                            <td>Windows 11 (5 жовтня 2021)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Остання тестова версія</strong></td>
+                            <td>10.0.22567.200 (7 березня 2022)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Метод оновлення</strong></td>
+                            <td>Центр оновлення Windows</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Менеджери пакетів</strong></td>
+                            <td>Установник Windows і Microsoft Store</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Підтримувані мови</strong></td>
+                            <td>Багатомовна</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Підтримувані платформи</strong></td>
+                            <td>ARM, IA-64, MIPS, DEC Alpha, PowerPC і x86</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Тип ядра</strong></td>
+                            <td>Гібридне ядро</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Інтерфейс</strong></td>
+                            <td>Windows Runtime, Windows API, .NET Framework, Універсальна платформа Windows, .NET
+                                Compact Framework, .NET, Windows Forms і Windows Presentation Foundation</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Ліцензія</strong></td>
+                            <td>Microsoft EULA</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Стан</strong></td>
+                            <td>Актуальний</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Попередня</strong></td>
+                            <td>MS-DOS</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </aside>
+        </div>
     </div>
-    <footer>
-        <p> <a href="Резюме.html">© Сімак</a></p>
-        <p>Цитата дня: <span id="quote-of-the-day"></span></p>
+    <footer class="text-center bg-light py-4 order-3 mt-10 bg-light text-dark px-5 container-fluid rounded">
+        <p class="mb-0"> <a href="Резюме.html" class="text-dark">© Сімак</a></p>
+        <p class="mb-0">Цитата дня: <span id="quote-of-the-day" class="text-dark"></span></p>
     </footer>
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
     <script src="quote.js"></script>
-
 </body>
 
 </html>
